@@ -40,3 +40,5 @@ Thumbs.db
 
 # Local env files
 *.env.local
+.nx/cache
+.nx/workspace-data
